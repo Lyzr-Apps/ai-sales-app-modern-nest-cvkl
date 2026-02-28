@@ -1,0 +1,15 @@
+{
+  "agent_name": "Viral Screening Agent",
+  "agent_id": "69a2f8e602d22f6533d62dd3",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_fields": {
+    "hook_patterns": "string",
+    "structure_blueprints": "string",
+    "retention_tactics": "string",
+    "editing_styles": "string",
+    "cta_patterns": "string",
+    "blueprint_cards": "string"
+  }
+}

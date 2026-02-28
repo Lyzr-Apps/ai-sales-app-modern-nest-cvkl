@@ -1,0 +1,18 @@
+{
+  "agent_name": "Product Intelligence Agent",
+  "agent_id": "69a2f8e5944ebcd883b3b36f",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_fields": {
+    "product_name": "string",
+    "target_persona": "string",
+    "pain_points": "string",
+    "usps": "string",
+    "key_benefits": "string",
+    "objections": "string",
+    "offer_summary": "string",
+    "messaging_framework": "string",
+    "recommended_angles": "string"
+  }
+}

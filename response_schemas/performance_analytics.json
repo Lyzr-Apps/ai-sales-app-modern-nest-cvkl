@@ -1,0 +1,16 @@
+{
+  "agent_name": "Performance Analytics Agent",
+  "agent_id": "69a2f921e6ad17493af399ab",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_fields": {
+    "views_summary": "string",
+    "engagement_metrics": "string",
+    "conversion_data": "string",
+    "revenue_report": "string",
+    "top_performers": "string",
+    "trend_analysis": "string",
+    "recommendations": "string"
+  }
+}

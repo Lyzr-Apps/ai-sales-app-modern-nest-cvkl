@@ -1,0 +1,15 @@
+{
+  "agent_name": "Optimization & Learning Agent",
+  "agent_id": "69a2f9227dae55a11f83a1b4",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_fields": {
+    "winning_patterns": "string",
+    "optimization_recommendations": "string",
+    "ab_test_hypotheses": "string",
+    "strategy_updates": "string",
+    "stale_content_flags": "string",
+    "new_angle_suggestions": "string"
+  }
+}

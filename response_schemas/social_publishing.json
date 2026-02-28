@@ -1,0 +1,15 @@
+{
+  "agent_name": "Social Publishing Agent",
+  "agent_id": "69a2f92167fffbc37f7650c5",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_fields": {
+    "posting_schedule": "string",
+    "instagram_format": "string",
+    "tiktok_format": "string",
+    "posting_checklist": "string",
+    "cross_post_strategy": "string",
+    "status": "string"
+  }
+}

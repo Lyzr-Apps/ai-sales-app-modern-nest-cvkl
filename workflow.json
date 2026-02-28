@@ -1,0 +1,31 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "User Input / Daily Trigger", "nodeCategory": "input"},
+    {"id": "pipeline_orchestrator", "type": "Agent", "label": "Pipeline Orchestrator", "nodeCategory": "agent"},
+    {"id": "product_intelligence", "type": "Agent", "label": "Product Intelligence Agent", "nodeCategory": "agent"},
+    {"id": "market_research", "type": "Agent", "label": "Market Research & Trend Agent", "nodeCategory": "agent"},
+    {"id": "viral_screening", "type": "Agent", "label": "Viral Screening Agent", "nodeCategory": "agent"},
+    {"id": "content_strategy", "type": "Agent", "label": "Content Strategy Agent", "nodeCategory": "agent"},
+    {"id": "script_copywriting", "type": "Agent", "label": "Script & Copywriting Agent", "nodeCategory": "agent"},
+    {"id": "compliance_risk", "type": "Agent", "label": "Compliance & Risk Agent", "nodeCategory": "agent"},
+    {"id": "video_creation", "type": "Agent", "label": "Video Creation Agent", "nodeCategory": "agent"},
+    {"id": "social_publishing", "type": "Agent", "label": "Social Publishing Agent", "nodeCategory": "agent"},
+    {"id": "performance_analytics", "type": "Agent", "label": "Performance Analytics Agent", "nodeCategory": "agent"},
+    {"id": "optimization_learning", "type": "Agent", "label": "Optimization & Learning Agent", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "Pipeline Output", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "pipeline_orchestrator"},
+    {"source": "pipeline_orchestrator", "target": "product_intelligence"},
+    {"source": "pipeline_orchestrator", "target": "market_research"},
+    {"source": "pipeline_orchestrator", "target": "viral_screening"},
+    {"source": "pipeline_orchestrator", "target": "content_strategy"},
+    {"source": "pipeline_orchestrator", "target": "script_copywriting"},
+    {"source": "pipeline_orchestrator", "target": "compliance_risk"},
+    {"source": "pipeline_orchestrator", "target": "video_creation"},
+    {"source": "pipeline_orchestrator", "target": "social_publishing"},
+    {"source": "pipeline_orchestrator", "target": "performance_analytics"},
+    {"source": "pipeline_orchestrator", "target": "optimization_learning"},
+    {"source": "pipeline_orchestrator", "target": "output_node"}
+  ]
+}

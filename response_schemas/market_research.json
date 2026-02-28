@@ -1,0 +1,16 @@
+{
+  "agent_name": "Market Research & Trend Agent",
+  "agent_id": "69a2f8e6617524a6e288b9b8",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_fields": {
+    "trending_topics": "string",
+    "trending_hashtags": "string",
+    "audio_trends": "string",
+    "content_formats": "string",
+    "posting_times": "string",
+    "platform_insights": "string",
+    "niche_opportunities": "string"
+  }
+}

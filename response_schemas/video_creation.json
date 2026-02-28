@@ -1,0 +1,15 @@
+{
+  "agent_name": "Video Creation Agent",
+  "agent_id": "69a2f9217d10af8965e14aca",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_fields": {
+    "tts_specification": "string",
+    "subtitle_spec": "string",
+    "broll_instructions": "string",
+    "render_spec": "string",
+    "music_notes": "string",
+    "production_summary": "string"
+  }
+}

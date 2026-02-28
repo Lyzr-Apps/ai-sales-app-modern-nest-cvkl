@@ -1,0 +1,15 @@
+{
+  "agent_name": "Content Strategy Agent",
+  "agent_id": "69a2f8e6944ebcd883b3b371",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_fields": {
+    "calendar_overview": "string",
+    "daily_brief": "string",
+    "content_themes": "string",
+    "format_rotation": "string",
+    "ab_test_plan": "string",
+    "weekly_focus": "string"
+  }
+}

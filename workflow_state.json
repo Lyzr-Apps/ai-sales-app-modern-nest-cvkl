@@ -1,0 +1,75 @@
+{
+  "agents": {
+    "pipeline_orchestrator": {
+      "agent_id": "69a2f94e617524a6e288b9ba",
+      "name": "Pipeline Orchestrator",
+      "type": "manager"
+    },
+    "product_intelligence": {
+      "agent_id": "69a2f8e5944ebcd883b3b36f",
+      "name": "Product Intelligence Agent",
+      "type": "sub-agent"
+    },
+    "market_research": {
+      "agent_id": "69a2f8e6617524a6e288b9b8",
+      "name": "Market Research & Trend Agent",
+      "type": "sub-agent"
+    },
+    "viral_screening": {
+      "agent_id": "69a2f8e602d22f6533d62dd3",
+      "name": "Viral Screening Agent",
+      "type": "sub-agent"
+    },
+    "content_strategy": {
+      "agent_id": "69a2f8e6944ebcd883b3b371",
+      "name": "Content Strategy Agent",
+      "type": "sub-agent"
+    },
+    "script_copywriting": {
+      "agent_id": "69a2f8e6e6ad17493af399a9",
+      "name": "Script & Copywriting Agent",
+      "type": "sub-agent"
+    },
+    "compliance_risk": {
+      "agent_id": "69a2f935906a4d3bc28cc469",
+      "name": "Compliance & Risk Agent",
+      "type": "sub-agent"
+    },
+    "video_creation": {
+      "agent_id": "69a2f9217d10af8965e14aca",
+      "name": "Video Creation Agent",
+      "type": "sub-agent"
+    },
+    "social_publishing": {
+      "agent_id": "69a2f92167fffbc37f7650c5",
+      "name": "Social Publishing Agent",
+      "type": "sub-agent"
+    },
+    "performance_analytics": {
+      "agent_id": "69a2f921e6ad17493af399ab",
+      "name": "Performance Analytics Agent",
+      "type": "sub-agent"
+    },
+    "optimization_learning": {
+      "agent_id": "69a2f9227dae55a11f83a1b4",
+      "name": "Optimization & Learning Agent",
+      "type": "sub-agent"
+    }
+  },
+  "schedules": {
+    "daily_pipeline": {
+      "schedule_id": "69a2f95625d4d77f732f3ca9",
+      "agent_id": "69a2f94e617524a6e288b9ba",
+      "cron": "0 6 * * *",
+      "timezone": "Europe/Berlin",
+      "is_active": false
+    },
+    "daily_analytics": {
+      "schedule_id": "69a2f95725d4d77f732f3caa",
+      "agent_id": "69a2f921e6ad17493af399ab",
+      "cron": "0 22 * * *",
+      "timezone": "Europe/Berlin",
+      "is_active": false
+    }
+  }
+}

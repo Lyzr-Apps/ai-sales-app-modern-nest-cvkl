@@ -1,0 +1,16 @@
+{
+  "agent_name": "Pipeline Orchestrator",
+  "agent_id": "69a2f94e617524a6e288b9ba",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_fields": {
+    "pipeline_status": "string",
+    "current_step": "string",
+    "completed_steps": "string",
+    "artifacts_produced": "string",
+    "issues_encountered": "string",
+    "next_actions": "string",
+    "summary": "string"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "agent_name": "Pipeline Orchestrator",
+  "agent_id": "69a2f94e617524a6e288b9ba",
+  "description": "Coordinates the daily content pipeline state machine -- routes tasks sequentially to sub-agents, manages retries, aggregates status, and ensures all artifacts are produced before publishing",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "pipeline_status": "string",
+    "current_step": "string",
+    "completed_steps": "string",
+    "artifacts_produced": "string",
+    "issues_encountered": "string",
+    "next_actions": "string",
+    "summary": "string"
+  },
+  "example_response": {
+    "pipeline_status": "sample string",
+    "current_step": "sample string",
+    "completed_steps": "sample string",
+    "artifacts_produced": "sample string",
+    "issues_encountered": "sample string",
+    "next_actions": "sample string",
+    "summary": "sample string"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "agent_name": "Compliance & Risk Agent",
+  "agent_id": "69a2f935906a4d3bc28cc469",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_fields": {
+    "overall_status": "string",
+    "issues_found": "string",
+    "fix_suggestions": "string",
+    "corrected_content": "string",
+    "disclaimer_check": "string",
+    "platform_compliance": "string"
+  }
+}
